@@ -58,7 +58,7 @@
 
   <section id="formView">
     <h1>طلب مكالمة ملاءمة</h1>
-    <p class="intro">مكالمة مجانية قصيرة لنتأكّد إذا المرافقة المدفوعة مناسبة لمشروعك، بدون التزام بالشراء. <b>هاي مش جلسة استشارة.</b></p>
+    <p class="intro">مكالمة مجانية قصيرة لنتأكّد إذا واحد من برامجنا مناسب لمشروعك، بدون التزام بالشراء. <b>هاي مش جلسة استشارة.</b></p>
 
     <form id="fitForm" novalidate>
       <div class="q" data-q="contact">
@@ -116,7 +116,7 @@
         <span class="ql" id="l_budget"><span class="qn">7</span>إذا كان هناك برنامج ممكن يساعدك، هل عندك ميزانية تستثمر فيها خلال الشهر الجاي؟</span>
         <div class="opts">
           <label class="opt"><input type="radio" name="budget" value="yes"><span class="dot"></span><span class="t">نعم، خصّصت ميزانية</span></label>
-          <label class="opt"><input type="radio" name="budget" value="maybe"><span class="dot"></span><span class="t">ممكن، حسب تفاصيل المرافقة والسعر</span></label>
+          <label class="opt"><input type="radio" name="budget" value="maybe"><span class="dot"></span><span class="t">ممكن، حسب تفاصيل البرنامج والسعر</span></label>
           <label class="opt"><input type="radio" name="budget" value="no"><span class="dot"></span><span class="t">لا، حالياً ببحث عن موارد مجانية</span></label>
         </div>
         <p class="err">اختار إجابة وحدة.</p>
@@ -161,7 +161,7 @@ const LABELS = {
   sales:{none:'ما في مبيعات بعد',lt1000:'أقل من $1,000','1000-2000':'من $1,000 لـ $2,000','2000-3000':'من $2,000 لـ $3,000','3000plus':'$3,000 وفوق'},
   ready:{month:'خلال الشهر الجاي','2-3':'خلال 2–3 أشهر',exploring:'حاليًا بستكشف'},
   // البادئة (أستثمر / مبدئياً) بتعطي أيقونة الأولوية بإيميل الإشعار
-  budget:{yes:'أستثمر · نعم، خصّصت ميزانية',maybe:'مبدئياً · ممكن، حسب تفاصيل المرافقة والسعر',no:'لا، حالياً ببحث عن موارد مجانية'}
+  budget:{yes:'أستثمر · نعم، خصّصت ميزانية',maybe:'مبدئياً · ممكن، حسب تفاصيل البرنامج والسعر',no:'لا، حالياً ببحث عن موارد مجانية'}
 };
 
 const form = document.getElementById('fitForm');
