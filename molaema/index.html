@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طلب مكالمة ملاءمة | ريما يعقوب</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13293D; --copper:#B0603A; --copper-d:#94502F; --sand:#FBF8F3; --line:#E3D6C6;
+    --text:#2B3A48; --muted:#5B6B78; --white:#FFFDF9; --ok:#1F6F6B; --err:#A33A2B;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;background:var(--sand);color:var(--text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:620px;margin:0 auto;padding:28px 18px 60px}
+  .brand{font-family:Alexandria,Tahoma,sans-serif;font-weight:700;color:var(--copper);font-size:15px;margin:0 0 8px}
+  h1{font-family:Alexandria,Tahoma,sans-serif;font-weight:800;color:var(--navy);font-size:clamp(26px,7vw,34px);line-height:1.35;margin:0 0 12px}
+  .intro{background:var(--white);border-right:5px solid var(--copper);border-radius:12px;padding:14px 16px;margin:0 0 26px;color:var(--text)}
+  .intro b{color:var(--navy)}
+  form{display:flex;flex-direction:column;gap:22px}
+  .q{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+  .q.bad{border-color:var(--err)}
+  .ql{display:block;font-weight:700;color:var(--navy);font-size:18px;margin:0 0 4px}
+  .qn{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--navy);color:var(--white);font-size:14px;margin-left:8px;font-family:Alexandria,sans-serif}
+  .hint{color:var(--muted);font-size:14.5px;margin:0 0 10px}
+  input[type=text],input[type=email],textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;margin-top:8px;outline:none}
+  input:focus,textarea:focus{border-color:var(--copper)}
+  textarea{min-height:96px;resize:vertical}
+  .sub{font-size:15px;font-weight:600;color:var(--navy);margin:12px 0 0}
+  .opts{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+  .opt{position:relative;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;cursor:pointer;background:#fff;min-height:48px}
+  .opt input{position:absolute;opacity:0;pointer-events:none}
+  .dot{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #B9AA97;background:#fff}
+  .opt:has(input:checked){border-color:var(--copper);background:#FDF3EC}
+  .opt:has(input:checked) .dot{border-color:var(--copper);box-shadow:inset 0 0 0 4px #fff;background:var(--copper)}
+  .opt:has(input:focus-visible){outline:2px solid var(--copper);outline-offset:2px}
+  .opt span.t{direction:rtl;unicode-bidi:plaintext}
+  .err{display:none;color:var(--err);font-size:14px;margin:8px 0 0}
+  .q.bad .err{display:block}
+  .btn{display:block;width:100%;font-family:Alexandria,Tahoma,sans-serif;font-weight:700;font-size:19px;color:var(--white);background:var(--copper);border:0;border-radius:12px;padding:16px;cursor:pointer;text-align:center;text-decoration:none}
+  .btn:hover{background:var(--copper-d)}
+  .btn[disabled]{opacity:.6;cursor:wait}
+  .note{color:var(--muted);font-size:13.5px;text-align:center;margin:4px 0 0}
+  .done{display:none;text-align:center;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:34px 20px}
+  .done h2{font-family:Alexandria,Tahoma,sans-serif;color:var(--navy);font-size:26px;margin:0 0 10px}
+  .done p{margin:0 0 22px}
+  .tick{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;font-size:34px;line-height:64px;margin:0 auto 16px}
+  bdi{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="brand">ويبنار «استراتيجية 2027» مع ريما يعقوب</p>
+
+  <section id="formView">
+    <h1>طلب مكالمة ملاءمة</h1>
+    <p class="intro">مكالمة مجانية قصيرة لنتأكّد إذا المرافقة المدفوعة مناسبة لمشروعك، بدون التزام بالشراء. <b>هاي مش جلسة استشارة.</b></p>
+
+    <form id="fitForm" novalidate>
+      <div class="q" data-q="contact">
+        <span class="ql"><span class="qn">1</span>الاسم والبريد الإلكتروني</span>
+        <input type="text" name="name" autocomplete="name" placeholder="الاسم" aria-label="الاسم">
+        <input type="email" name="email" autocomplete="email" inputmode="email" dir="ltr" style="text-align:right" placeholder="البريد الإلكتروني" aria-label="البريد الإلكتروني">
+        <p class="err">اكتب الاسم وبريد إلكتروني صحيح.</p>
+      </div>
+
+      <div class="q" data-q="service">
+        <label class="ql" for="service"><span class="qn">2</span>ما هي الخدمة أو المنتج اللي بتبيعه اليوم؟</label>
+        <input type="text" id="service" name="service">
+        <p class="err">هاد السؤال مطلوب.</p>
+      </div>
+
+      <div class="q" data-q="platform">
+        <label class="ql" for="platform"><span class="qn">3</span>صفحة الإنستغرام أو منصة التسويق الرئيسية</label>
+        <p class="hint">رابط أو اسم الحساب.</p>
+        <input type="text" id="platform" name="platform" dir="ltr" style="text-align:right" placeholder="instagram.com/...">
+        <p class="err">هاد السؤال مطلوب.</p>
+      </div>
+
+      <div class="q" data-q="sales" role="radiogroup" aria-labelledby="l_sales">
+        <span class="ql" id="l_sales"><span class="qn">4</span>كم متوسط مبيعات مشروعك الشهرية بآخر 3 أشهر، قبل المصاريف؟</span>
+        <p class="hint">بالدولار أو ما يعادله.</p>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="sales" value="none"><span class="dot"></span><span class="t">ما في مبيعات بعد</span></label>
+          <label class="opt"><input type="radio" name="sales" value="lt1000"><span class="dot"></span><span class="t">أقل من <bdi>$1,000</bdi></span></label>
+          <label class="opt"><input type="radio" name="sales" value="1000-2000"><span class="dot"></span><span class="t">من <bdi>$1,000</bdi> لـ <bdi>$2,000</bdi></span></label>
+          <label class="opt"><input type="radio" name="sales" value="2000-3000"><span class="dot"></span><span class="t">من <bdi>$2,000</bdi> لـ <bdi>$3,000</bdi></span></label>
+          <label class="opt"><input type="radio" name="sales" value="3000plus"><span class="dot"></span><span class="t"><bdi>$3,000</bdi> وفوق</span></label>
+        </div>
+        <p class="err">اختار إجابة وحدة.</p>
+      </div>
+
+      <div class="q" data-q="goal">
+        <label class="ql" for="goal"><span class="qn">5</span>ما هي النتيجة المحدّدة بالأرقام اللي بدك تحققها بأول <bdi>90</bdi> يوم من <bdi>2027</bdi>؟</label>
+        <textarea id="goal" name="goal"></textarea>
+        <label class="sub" for="tried">وما الذي جرّبته حتى الآن؟</label>
+        <textarea id="tried" name="tried"></textarea>
+        <p class="err">جاوب على الجزئين.</p>
+      </div>
+
+      <div class="q" data-q="ready" role="radiogroup" aria-labelledby="l_ready">
+        <span class="ql" id="l_ready"><span class="qn">6</span>إذا كان هناك برنامج ممكن يساعدك وتريد أن تعرف عنه، خلال كم من الوقت مستعد أن تبدأ؟</span>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="ready" value="month"><span class="dot"></span><span class="t">خلال الشهر الجاي</span></label>
+          <label class="opt"><input type="radio" name="ready" value="2-3"><span class="dot"></span><span class="t">خلال <bdi>2–3</bdi> أشهر</span></label>
+          <label class="opt"><input type="radio" name="ready" value="exploring"><span class="dot"></span><span class="t">حاليًا بستكشف</span></label>
+        </div>
+        <p class="err">اختار إجابة وحدة.</p>
+      </div>
+
+      <div class="q" data-q="budget" role="radiogroup" aria-labelledby="l_budget">
+        <span class="ql" id="l_budget"><span class="qn">7</span>إذا كان هناك برنامج ممكن يساعدك، هل عندك ميزانية تستثمر فيها خلال الشهر الجاي؟</span>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="budget" value="yes"><span class="dot"></span><span class="t">نعم، خصّصت ميزانية</span></label>
+          <label class="opt"><input type="radio" name="budget" value="maybe"><span class="dot"></span><span class="t">ممكن، حسب تفاصيل المرافقة والسعر</span></label>
+          <label class="opt"><input type="radio" name="budget" value="no"><span class="dot"></span><span class="t">لا، حالياً ببحث عن موارد مجانية</span></label>
+        </div>
+        <p class="err">اختار إجابة وحدة.</p>
+      </div>
+
+      <button type="submit" class="btn" id="sendBtn">إرسال</button>
+      <p class="note">معلوماتك بتوصل لريما بس، وما بتنشارك مع حدا.</p>
+    </form>
+  </section>
+
+  <section class="done" id="doneYes" aria-live="polite">
+    <div class="tick">✓</div>
+    <h2>شكرًا إنك عبّيت الاستمارة</h2>
+    <p>الخطوة الجاية: اختار الموعد اللي بيناسبك للمكالمة.</p>
+    <a class="btn" id="bookBtn" href="#" target="_blank" rel="noopener">اختار موعدك</a>
+  </section>
+
+  <section class="done" id="doneNo" aria-live="polite">
+    <div class="tick">✓</div>
+    <h2>شكرًا إنك عبّيت الاستمارة</h2>
+  </section>
+</main>
+
+<script>
+/* ===== الإعدادات ===== */
+const CONFIG = {
+  // Apps Script (doPost). البيانات بتنبعت بجسم الطلب، مش بالرابط.
+  ENDPOINT: 'https://script.google.com/macros/s/AKfycbztxXKfPrMwKGVh_PTvsWlA92i6FIFIdx-cvtfuLo0_EIHcpw6TIIZQtNzGx1yu1Sgn/exec',
+  // كالندر مكالمة الملاءمة بأسترونات (الشخص بيختار الموعد بنفسه)
+  CALENDAR_URL: 'https://pay.rimayaqub.com/widget/bookings/rima-program-call?utm_source=webinar&utm_campaign=webinar0612_fit',
+  SOURCE: 'ويبنار استراتيجية 2027 · 6.12',
+  SEND: true
+};
+
+/* زر الحجز بيظهر بس إذا: جاهز خلال الشهر الجاي + ميزانية «نعم» أو «ممكن».
+   سؤال المبيعات (3) للتشخيص بس، وما إله دخل بالقرار. */
+function showBooking(a){
+  return a.ready === 'month' && (a.budget === 'yes' || a.budget === 'maybe');
+}
+
+const LABELS = {
+  sales:{none:'ما في مبيعات بعد',lt1000:'أقل من $1,000','1000-2000':'من $1,000 لـ $2,000','2000-3000':'من $2,000 لـ $3,000','3000plus':'$3,000 وفوق'},
+  ready:{month:'خلال الشهر الجاي','2-3':'خلال 2–3 أشهر',exploring:'حاليًا بستكشف'},
+  // البادئة (أستثمر / مبدئياً) بتعطي أيقونة الأولوية بإيميل الإشعار
+  budget:{yes:'أستثمر · نعم، خصّصت ميزانية',maybe:'مبدئياً · ممكن، حسب تفاصيل المرافقة والسعر',no:'لا، حالياً ببحث عن موارد مجانية'}
+};
+
+const form = document.getElementById('fitForm');
+const val = n => (form.elements[n] && form.elements[n].value || '').trim();
+const radio = n => { const r = form.querySelector('input[name="'+n+'"]:checked'); return r ? r.value : ''; };
+const emailOk = e => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
+
+function collect(){
+  return { name:val('name'), email:val('email'), service:val('service'), platform:val('platform'), sales:radio('sales'),
+           goal:val('goal'), tried:val('tried'), ready:radio('ready'), budget:radio('budget') };
+}
+
+function validate(a){
+  const bad = {
+    contact: !a.name || !emailOk(a.email),
+    service: !a.service,
+    platform: !a.platform,
+    sales: !a.sales,
+    goal: !a.goal || !a.tried,
+    ready: !a.ready,
+    budget: !a.budget
+  };
+  let first = null;
+  Object.keys(bad).forEach(k => {
+    const box = form.querySelector('[data-q="'+k+'"]');
+    box.classList.toggle('bad', bad[k]);
+    if (bad[k] && !first) first = box;
+  });
+  if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+  return !first;
+}
+
+function payload(a, booking){
+  // أسماء الحقول = أعمدة الشيت الموجود
+  return {
+    'الاسم': a.name,
+    'الإيميل': a.email,
+    'نوع الخدمة': a.service + ' | المنصة: ' + a.platform,
+    'الدخل الشهري': 'مبيعات شهرية: ' + LABELS.sales[a.sales],
+    'هدف الدخل الشهري': 'هدف 90 يوم: ' + a.goal + ' | جرّب: ' + a.tried,
+    'الاستعداد للتغيير': 'متى جاهز: ' + LABELS.ready[a.ready],
+    'الجاهزية للاستثمار': LABELS.budget[a.budget],
+    'الملاءمة': CONFIG.SOURCE + (booking ? ' · ظهر زر الحجز' : ' · بدون زر حجز'),
+    // للإيميل: كل سؤال مع جوابه
+    _form: 'fit0612',
+    _booking: booking,
+    _answers: [
+      ['الاسم', a.name],
+      ['البريد الإلكتروني', a.email],
+      ['ما هي الخدمة أو المنتج اللي بتبيعه اليوم؟', a.service],
+      ['صفحة الإنستغرام أو منصة التسويق الرئيسية', a.platform],
+      ['متوسط المبيعات الشهرية بآخر 3 أشهر', LABELS.sales[a.sales]],
+      ['النتيجة المحدّدة بالأرقام لأول 90 يوم من 2027', a.goal],
+      ['شو جرّب حتى الآن', a.tried],
+      ['خلال كم من الوقت مستعد يبدأ', LABELS.ready[a.ready]],
+      ['ميزانية خلال الشهر الجاي', LABELS.budget[a.budget].replace(/^(أستثمر|مبدئياً) · /, '')]
+    ]
+  };
+}
+
+form.addEventListener('input', e => { const q = e.target.closest('.q'); if (q) q.classList.remove('bad'); });
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const a = collect();
+  if (!validate(a)) return;
+  const booking = showBooking(a);
+  const btn = document.getElementById('sendBtn');
+  btn.disabled = true; btn.textContent = 'عم نبعت…';
+  if (CONFIG.SEND) {
+    try {
+      await fetch(CONFIG.ENDPOINT, { method:'POST', mode:'no-cors', keepalive:true,
+        headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload(a, booking)) });
+    } catch (err) { console.warn('send failed', err); }
+  }
+  document.getElementById('formView').style.display = 'none';
+  const done = document.getElementById(booking ? 'doneYes' : 'doneNo');
+  if (booking) document.getElementById('bookBtn').href = CONFIG.CALENDAR_URL;
+  done.style.display = 'block';
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>
