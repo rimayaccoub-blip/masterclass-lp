@@ -58,7 +58,7 @@ p{margin:0 0 14px}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero .lead{color:#C9CDD6;margin:20px 0 28px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero .note{font-size:14px;color:#9AA3B2}
+.hero .note{font-size:14px;color:#9AA3B2;flex-basis:100%}
 .ph{position:relative;align-self:stretch;display:flex;align-items:flex-end}
 .ph img{width:100%;max-height:640px;object-fit:cover;object-position:50% 30%;border-radius:220px 220px 0 0;border:1px solid #2A3B57;border-bottom:0}
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#22324C;border-top:1px solid #22324C;margin-top:0}
@@ -179,7 +179,9 @@ body{font-size:16px}
 .track{grid-column:1/-1;grid-row:2}
 .chg{grid-row:1;grid-column:2}
 .mbar{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--navy);border-top:1px solid #24354F}
-.mbar .btn{width:100%}
+.mbar{gap:10px}
+.mbar .btn{flex:1;padding:0 12px}
+.mbar .mpay{background:#F7F4EF}
 footer{padding-bottom:96px}
 }
 </style>
@@ -200,6 +202,7 @@ footer{padding-bottom:96px}
       <p class="lead">ליווי עסקי לבעלי קליניקות, מטפלים, מאמנים וסטודיו שכבר עובדים קשה ורוצים שהעסק יביא יותר. בונים יחד אסטרטגיה ומערכת: הצעה ברורה, מחיר לפי ערך, ודרך קבועה להביא לקוחות.</p>
       <div class="cta">
         <a class="btn" href="https://wa.me/972559311440?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%99%D7%9E%D7%94%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%93%D7%A3%20%D7%A9%D7%9C%D7%9A%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A4%D7%92%D7%99%D7%A9%D7%AA%20%D7%90%D7%91%D7%97%D7%95%D7%9F%20%D7%91%D7%9E%D7%97%D7%99%D7%A8%20%D7%A9%D7%9C%20%D7%A1%D7%95%D7%A3%20%D7%94%D7%A9%D7%A0%D7%94" target="_blank" rel="noopener">לפגישת אבחון ב-290 ₪</a>
+        <a class="btn ghost" href="https://mrng.to/VxVoG2OBEQ" target="_blank" rel="noopener">לתשלום ישיר, 290 ₪</a>
         <span class="note">מחיר סוף שנה: 290 ₪ במקום 590 ₪, עד 31.12</span>
       </div>
     </div>
@@ -358,7 +361,7 @@ footer{padding-bottom:96px}
   </div>
 </footer>
 
-<div class="mbar"><a class="btn" href="https://wa.me/972559311440?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%99%D7%9E%D7%94%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%93%D7%A3%20%D7%A9%D7%9C%D7%9A%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A4%D7%92%D7%99%D7%A9%D7%AA%20%D7%90%D7%91%D7%97%D7%95%D7%9F%20%D7%91%D7%9E%D7%97%D7%99%D7%A8%20%D7%A9%D7%9C%20%D7%A1%D7%95%D7%A3%20%D7%94%D7%A9%D7%A0%D7%94" target="_blank" rel="noopener">לפגישת אבחון ב-290 ₪</a></div>
+<div class="mbar"><a class="btn" href="https://wa.me/972559311440?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%99%D7%9E%D7%94%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%93%D7%A3%20%D7%A9%D7%9C%D7%9A%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A4%D7%92%D7%99%D7%A9%D7%AA%20%D7%90%D7%91%D7%97%D7%95%D7%9F%20%D7%91%D7%9E%D7%97%D7%99%D7%A8%20%D7%A9%D7%9C%20%D7%A1%D7%95%D7%A3%20%D7%94%D7%A9%D7%A0%D7%94" target="_blank" rel="noopener">וואטסאפ</a><a class="btn mpay" href="https://mrng.to/VxVoG2OBEQ" target="_blank" rel="noopener">תשלום 290 ₪</a></div>
 
 <script>
 {
