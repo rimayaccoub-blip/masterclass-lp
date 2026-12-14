@@ -410,3 +410,22 @@ html[lang="en"] .compare h4{font-family:var(--en-display);font-weight:600;font-s
 
 .post-body .course-box p{color:var(--ivory)}
 .post-body .course-box .btn{margin-top:6px}
+
+/* ===== Voices page (video stories) ===== */
+.voices-hero{padding:150px 0 70px}
+.voices-hero h1{font-size:clamp(40px,5.4vw,74px);margin:26px 0 24px;color:var(--ink)}
+.voices-hero .lead{max-width:720px;color:var(--muted);font-size:19px}
+.vstories{padding-top:40px;padding-bottom:40px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.vcard{display:flex;flex-direction:column;gap:18px}
+.vcard video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink);display:block;border:1px solid var(--line)}
+.vcap h3{font-size:clamp(18px,1.45vw,21px);line-height:1.5;color:var(--ink)}
+.vcap p{font-size:14px;color:var(--muted);margin-top:8px}
+.vcap p::before{content:"";display:inline-block;width:18px;height:1px;background:var(--copper);vertical-align:middle;margin-inline-end:10px}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.vgrid{grid-template-columns:1fr;max-width:380px;margin:0 auto}}
+.voices-more{margin-top:44px}
+.vwide{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.vwide video{width:100%;aspect-ratio:1080/520;background:#000;display:block;border:1px solid var(--line)}
+.vwide .vcap h3{font-size:clamp(22px,2vw,30px)}
+@media(max-width:860px){.vwide{grid-template-columns:1fr;gap:18px}}
