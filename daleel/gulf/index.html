@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل التسعير الذكي</title>
+<meta name="claude:search" content="دليل تسعير تفاعلي للتلفون لمقدمي الخدمات من ريما يعقوب. يكتب الزائر اسمه وإيميله ويفتح الدليل: فحص سريع لتسعيره، خطوات قبل السعر، نماذج تسعير، وتمرين لبناء عرض High Ticket. تصميم كحلي وذهبي بخط عربي.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@600;700&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','914783969729003');fbq('track','PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F4EF,#081124);--card:light-dark(#fff,#12213f);--ink:light-dark(#0B1630,#e6ecf5);--mut:light-dark(#5A6782,#a9b6cc);
+--wine:light-dark(#0F1F3D,#E2C58A);--wineF:#0F1F3D;--gold:#C9A35E;--blush:light-dark(#E6ECF5,#1a2b4d);--line:light-dark(#DCE2EC,#243759)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Cairo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri",Cairo,sans-serif;line-height:1.25;margin:0}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+button,input,textarea{font:inherit}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--gold);color:#0B1630;font-weight:800;font-size:18px;cursor:pointer;text-align:center;text-decoration:none;line-height:54px}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,.chip:focus-visible,.opt:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* gate */
+#gate{background:#0F1F3D;color:#F6F4EF;min-height:100svh;display:flex;flex-direction:column}
+.photo{position:relative;height:52svh;min-height:340px;background:#0F1F3D url(../rima.jpg) center top/contain no-repeat}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0F1F3D 0%,transparent 22%)}
+.gbody{padding:0 20px 28px;margin-top:-28px;position:relative;z-index:1;max-width:560px;margin-inline:auto;width:100%}
+.tag{display:inline-block;background:var(--gold);color:#0B1630;font-weight:700;font-size:14px;border-radius:99px;padding:2px 14px;margin-bottom:12px}
+#gate h1{font-size:clamp(32px,8vw,44px);color:#fff}
+.lead{color:#E6ECF5;margin:12px 0 18px;font-size:17px}
+.gets{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.gets li{padding-inline-start:28px;position:relative;font-size:16px;color:#E6ECF5}
+.gets li::before{content:"";position:absolute;inset-inline-start:4px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+form{display:grid;gap:10px}
+label{font-size:14px;color:#C9D5E8}
+input{width:100%;min-height:52px;border-radius:12px;border:1px solid #33476e;background:#fff;color:#0B1630;padding:0 14px;font-size:16px}
+input[type=tel],input[type=email]{direction:ltr;text-align:right}
+.small{font-size:13px;color:#C9D5E8;margin-top:10px;text-align:center}
+.err{color:#ffd6a8;font-size:14px;min-height:20px}
+
+/* guide */
+#guide[hidden],#gate[hidden]{display:none}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{height:4px;background:var(--line)}.bar i{display:block;height:100%;width:0;background:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;text-decoration:none;color:var(--ink);min-height:36px;display:flex;align-items:center}
+header.hello{background:#0F1F3D;color:#F6F4EF;padding:30px 0 26px}
+header.hello h1{font-size:clamp(30px,7.5vw,40px);color:#fff;margin-bottom:10px}
+header.hello p{color:#E6ECF5}
+section{padding:34px 0 8px}
+section h2{font-size:clamp(25px,6.5vw,32px);color:var(--wine);margin-bottom:12px}
+.k{font-size:14px;color:var(--gold);font-weight:700;display:block;margin-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0}
+.big{font-size:20px;font-weight:700;line-height:1.5}
+.quote{border-inline-start:4px solid var(--gold);padding-inline-start:14px;font-size:19px;font-weight:700;margin:16px 0}
+
+/* quiz */
+.q{margin-bottom:16px}.q p{font-weight:700;margin-bottom:8px}
+.opts{display:grid;gap:8px}
+.opt{text-align:start;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 14px;cursor:pointer;font-size:16px;line-height:1.5}
+.opt[aria-pressed=true]{background:var(--gold);color:#0B1630;border-color:var(--gold);font-weight:700}
+.opt[aria-pressed=true]::before{content:"✓ ";font-weight:800}
+.opt:hover{border-color:var(--gold)}
+#qres{display:none;background:var(--blush);border-radius:14px;padding:14px;margin-top:6px}
+#qres.on{display:block}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 52px 18px 0}
+.steps li::before{content:counter(s);position:absolute;right:0;top:0;width:38px;height:38px;border-radius:50%;background:#0F1F3D;color:#fff;font-weight:800;display:grid;place-items:center}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:18px;top:40px;bottom:2px;width:2px;background:var(--line)}
+.steps b{display:block;font-size:18px}
+
+/* compare bars */
+.cmp{display:grid;gap:12px;margin-top:6px}
+.row .lbl{display:flex;justify-content:space-between;font-size:15px;margin-bottom:4px}
+.track{height:34px;background:var(--blush);border-radius:10px;overflow:hidden}
+.fill{height:100%;border-radius:10px;background:var(--mut)}
+.fill.g{background:var(--gold)}
+
+/* models */
+.models{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}
+.model{flex:0 0 82%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.model.best{border:2px solid var(--gold)}
+.model h3{font-size:20px;color:var(--wine);margin-bottom:6px}
+.model .fit{font-size:14px;color:var(--mut)}
+.pill{display:inline-block;background:var(--gold);color:#0B1630;border-radius:99px;font-size:13px;font-weight:700;padding:0 10px;margin-bottom:6px}
+.nav2{display:flex;gap:8px;justify-content:flex-start}
+.nav2 button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+
+/* checklist */
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.chk:last-child{border:0}
+.chk input{width:24px;height:24px;min-height:0;flex:none;margin-top:3px;accent-color:#0F1F3D}
+
+/* builder */
+.f{display:grid;gap:6px;margin-bottom:12px}
+.f label{color:var(--mut);font-size:15px}
+.f input,.f textarea{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:16px;width:100%}
+.f textarea{min-height:76px;resize:vertical}
+#offer{background:#0F1F3D;color:#fff;border-radius:16px;padding:16px;font-size:18px;line-height:1.7;margin:10px 0}
+.ghost{background:transparent;border:2px solid var(--gold);color:var(--ink)}
+
+/* end */
+.end{background:#0F1F3D;color:#F6F4EF;margin-top:36px;padding:36px 0 44px}
+.end h2{color:#fff;font-size:clamp(27px,7vw,36px);margin-bottom:12px}
+.end p{color:#E6ECF5}
+.sign{display:flex;gap:12px;align-items:center;margin:18px 0}
+.sign img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:center 20%;border:2px solid var(--gold)}
+.foot{text-align:center;font-size:13px;color:var(--mut);padding:18px}
+.who{display:flex;gap:14px;align-items:flex-start}
+.who img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:center 20%;border:2px solid var(--gold);flex:none}
+.lossbox{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:baseline;background:#0F1F3D;color:#E6ECF5;border-radius:14px;padding:16px;margin-top:6px}
+.lossbox b{color:#C9A35E;font-size:30px;font-weight:800;direction:ltr}
+.note{font-size:14px;color:var(--mut);text-align:center;margin:8px 0}
+.end .gets li{color:#E6ECF5}
+.end .k{color:#C9A35E}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ===== GATE ===== -->
+<div id="gate">
+  <div class="photo" role="img" aria-label="ريما يعقوب"></div>
+  <div class="gbody">
+    <span class="tag">هدية من ريما يعقوب</span>
+    <h1>دليل التسعير الذكي</h1>
+    <p class="lead">الخطأ في التسعير يكلفك الآلاف كل شهر. خدمتك الحالية قد تحقق لك دخلا أعلى، دون أن تدفع أكثر على التسويق.</p>
+    <ul class="gets">
+      <li>فحص سريع: هل سعرك مبني على قيمتك أم على المنافسين؟</li>
+      <li>كيف تنقل خدمتك من جلسة بـ150$ إلى باقة بـ1,400$</li>
+      <li>تمرين تبني فيه عرض High Ticket جاهزا</li>
+    </ul>
+    <form id="lf" novalidate>
+      <div><label for="n">الاسم</label><input id="n" name="name" autocomplete="name" required></div>
+      <div><label for="e">الإيميل</label><input id="e" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+      <div><label for="p">رقم الواتساب مع رمز الدولة</label><input id="p" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="err" id="er" aria-live="polite"></div>
+      <button class="btn" type="submit">افتح الدليل الآن</button>
+    </form>
+    <p class="small">مصمم للقراءة من الهاتف. 7 دقائق وتخرج بخطوة عملية.</p>
+    <p class="small">بالتسجيل توافق على استقبال رسائل من ريما عبر الإيميل، ويمكنك الإلغاء في أي وقت.</p>
+  </div>
+</div>
+
+<!-- ===== GUIDE ===== -->
+<div id="guide" hidden>
+  <div class="top">
+    <div class="bar"><i id="pb"></i></div>
+    <nav class="chips" aria-label="أقسام الدليل">
+      <a class="chip" href="#s1">فحص سريع</a><a class="chip" href="#loss">كم تخسر</a><a class="chip" href="#s2">قبل السعر</a><a class="chip" href="#s3">القيمة</a><a class="chip" href="#s4">من جلسة إلى باقة</a><a class="chip" href="#s5">العميل والمنافسين</a><a class="chip" href="#s6">اختبر سعرك</a><a class="chip" href="#s7">نماذج التسعير</a><a class="chip" href="#s8">High Ticket</a><a class="chip" href="#s9">التمرين</a>
+    </nav>
+  </div>
+
+  <header class="hello"><div class="wrap">
+    <h1>مرحبا<span id="nm"></span>، دعني أسألك سؤالا صريحا.</h1>
+    <p>تعمل من الصباح إلى المساء، وجدولك ممتلئ، وعندما تحسب في نهاية الشهر تجد أن ما يبقى لك أقل بكثير من جهدك؟</p>
+    <p>عندما يقول لك أحدهم «السعر مرتفع»، هل تخفضه قبل أن يكمل جملته؟</p>
+    <p>وكلما فكرت في رفع سعرك، هل تؤجل خوفا من خسارة العملاء؟</p>
+    <p class="quote" style="border-color:#C9A35E;color:#fff">إذا أجبت بنعم ولو مرة واحدة، فالمشكلة غالبا ليست في خدمتك، بل في سعرها.</p>
+    <p>هذا الدليل قصير ومباشر. أجب عن الأسئلة وأنت تقرأ، وفي النهاية سيكون لديك عرض مكتوب لخدمتك.</p>
+  </div></header>
+
+  <main class="wrap">
+
+    <section id="me">
+      <div class="card who">
+        <img src="../rima.jpg" alt="ريما يعقوب">
+        <div>
+          <span class="k">من أنا</span>
+          <p><b>أنا ريما يعقوب، مدربة ومستشارة أعمال.</b> منذ 7 سنوات أعمل مع مقدمي الخدمات: مراكز علاج وتجميل، مدربين، معالجين ومستشارين. رافقت بين 40 و60 صاحب عمل، وكانت الخطوة الأولى لجزء كبير منهم هي التسعير.</p>
+          <p>انتقل أحد العملاء من دخل 23,000 إلى 47,000 شهريا، بالخدمة نفسها تقريبا. ما تغير هو السعر وطريقة عرضه.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="s1">
+      <span class="k">فحص سريع</span>
+      <h2>على ماذا بنيت سعرك؟</h2>
+      <p>أربعة أسئلة. اختر الجواب الأقرب إلى واقعك.</p>
+      <div class="card" id="quiz"></div>
+      <div id="qres" aria-live="polite"></div>
+    </section>
+
+    <section id="loss">
+      <span class="k">الحساب الذي لا يجريه أحد</span>
+      <h2>كم يكلفك سعرك الحالي؟</h2>
+      <p>اكتب أرقامك الحقيقية بالعملة التي تعمل بها.</p>
+      <div class="card">
+        <div class="f"><label for="l1">سعر الخدمة أو الجلسة حاليا</label><input id="l1" inputmode="decimal" value="300"></div>
+        <div class="f"><label for="l2">عدد العملاء أو الجلسات في الشهر</label><input id="l2" inputmode="decimal" value="30"></div>
+        <div class="f"><label for="l3">لو كان سعرك أعلى بـ <b id="l3v">30</b>%</label><input id="l3" type="range" min="10" max="100" step="5" value="30" style="min-height:44px;padding:0;accent-color:#C9A35E"></div>
+        <div class="lossbox">
+          <span>الفرق الذي يضيع كل شهر</span><b id="lm">2,700</b>
+          <span>وفي السنة</span><b id="ly">32,400</b>
+        </div>
+        <p style="margin-top:12px">هذا تقدير للفرق بين سعرك الحالي والسعر الذي اخترته، بالعمل نفسه وعدد العملاء نفسه.</p>
+      </div>
+    </section>
+
+    <section id="s2">
+      <span class="k">قبل أي سعر</span>
+      <h2>أربع خطوات يجب أن تكون واضحة</h2>
+      <p>استراتيجية تسعير دون هذا الأساس قد تضيع عليك سنوات من المحاولة.</p>
+      <ol class="steps">
+        <li><b>تخصص دقيق</b>العملاء اليوم حائرون بين رسائل تسويقية كثيرة ومتناقضة. عندما يكون واضحا لمن تعمل وما النتيجة، تصبح أنت البوصلة.</li>
+        <li><b>ابدأ بخدمة واحدة مميزة</b>باقة بسيطة وواضحة لمدة 3 أشهر، مبنية على خبرة تتقنها فعلا.</li>
+        <li><b>تحدث مع جمهورك قبل أن تنفق</b>قبل الإعلانات والمواقع، تواصل مع من حولك وتأكد من وجود طلب حقيقي على الخدمة.</li>
+        <li><b>الثقة تبنى بالعلاقة</b>وليس بالمنشورات التسويقية. حضور حقيقي واستماع ودعم، وهكذا يأتيك عملاء راضون.</li>
+      </ol>
+    </section>
+
+    <section id="s3">
+      <span class="k">القيمة</span>
+      <h2>العميل لا يشتري جلسات. يشتري نتيجة.</h2>
+      <div class="card">
+        <p class="big">ما المشكلة التي تحلها؟ وكم تساوي عند العميل؟</p>
+        <p>حدد بوضوح ما الذي يتغير لدى العميل بعد العمل معك: وقت يوفره، دخل يزيد، ألم يخف، راحة بال. ثم حاول أن تحسب قيمة هذا التغيير بالمال.</p>
+        <p>ولا تنس الجانب العاطفي. الناس تشتري لأنها تشعر أنك فهمتها. وعندما يشعر العميل بالثقة والراحة معك، يصبح رفع السعر أسهل بكثير.</p>
+      </div>
+      <p class="quote">إذا كنت تقدم ورشة ترفع إنتاجية الموظفين، فاسأل: كم تساوي هذه الزيادة في دخل الشركة السنوي؟ هذا هو الرقم الذي تبني عليه سعرك.</p>
+    </section>
+
+    <section id="s4">
+      <span class="k">مثال من الواقع</span>
+      <h2>من جلسة بـ150$ إلى باقة بـ1,400$</h2>
+      <p>معالجة بالتدليك كانت تبيع الجلسة الواحدة بـ150$. يأتي العميل ويرتاح يومين ثم يعود الألم. وبدلا من بيع حل مؤقت، بنت باقة جلسات مع متابعة بسيطة ونتيجة واضحة.</p>
+      <div class="card">
+        <div class="cmp">
+          <div class="row"><div class="lbl"><span>جلسة واحدة</span><b>150$</b></div><div class="track"><div class="fill" style="width:11%"></div></div></div>
+          <div class="row"><div class="lbl"><span>باقة مع متابعة ونتيجة</span><b>1,400$</b></div><div class="track"><div class="fill g" style="width:100%"></div></div></div>
+        </div>
+      </div>
+      <p>ارتاح العملاء أكثر، وأصبح لديها دخل ثابت. الخبرة نفسها والوقت نفسه تقريبا. الفرق في طريقة البيع.</p>
+    </section>
+
+    <section id="s5">
+      <span class="k">العميل والمنافسين</span>
+      <h2>ليس كل شخص عميلا لك</h2>
+      <p>هناك عملاء يبحثون عن الأرخص، وعملاء يبحثون عن الحل والجودة. إذا كان سعرك موجها إلى النوع الأول، فستبقى تلاحق الأسعار الرخيصة وتستنزف وقتك وطاقتك.</p>
+      <div class="card"><p>معالج بالطب البديل كان يسوق خدماته للجميع. عندما ركز على موظفين فوق 35 سنة يعانون من ألم الرقبة بسبب الجلوس الطويل، وبنى خدمة خاصة لهم، زادت مبيعاته. أصبحت الرسالة والسعر واضحين ومناسبين للفئة.</p></div>
+      <p>أما المنافسون: افهم السوق ولا تقلد. إذا كان الجميع يسعر بـX، فهذا لا يعني أن عليك فعل الشيء نفسه. اقرأ تعليقات العملاء على خدمات مشابهة في جوجل وفيسبوك: ماذا يحبون؟ وما الذي يزعجهم؟ هناك تجد ما يميزك.</p>
+      <p class="quote">السعر الجيد = خدمة واضحة + نتيجة ملموسة + تسويق صحيح</p>
+    </section>
+
+    <section id="s6">
+      <span class="k">اختبر سعرك</span>
+      <h2>جرب مع أول 5 عملاء</h2>
+      <p>ابدأ بسعر مناسب وقابل للتعديل. بعد أول خمسة عملاء، اسأل نفسك:</p>
+      <div class="card" id="cl"></div>
+      <p>تعديل السعر ليس ضعفا. هو علامة على أنك تصغي إلى السوق وتبني عملا مستمرا.</p>
+    </section>
+
+    <section id="s7">
+      <span class="k">نماذج التسعير</span>
+      <h2>خمس طرق لتسعير خدمتك</h2>
+      <div class="models" id="models" tabindex="0" aria-label="نماذج التسعير"></div>
+      <div class="nav2"><button type="button" id="mp" aria-label="السابق">›</button><button type="button" id="mn" aria-label="التالي">‹</button></div>
+    </section>
+
+    <section id="s8">
+      <span class="k">High Ticket</span>
+      <h2>السعر العالي استراتيجية، وليس رقما</h2>
+      <ol class="steps">
+        <li><b>ابدأ بالقيمة والتحول</b>حدد النتيجة الكبيرة التي يصل إليها عميلك، واربط السعر بحجم الأثر، لا بعدد الساعات.</li>
+        <li><b>اعرض النتيجة، لا الخدمة</b>اربط سعرك مباشرة بالتغيير الذي يعيشه العميل: مال، وقت، صحة، جودة حياة.</li>
+        <li><b>صمم عرضا يصعب رفضه</b>ركز على النتيجة النهائية وأضف قيمة تمنح الأمان: متابعة، أدوات، التزام واضح.</li>
+        <li><b>استهدف العملاء المناسبين</b>وجه عرضك إلى من يقدر القيمة والجودة، لا إلى من يبحث عن الأرخص.</li>
+        <li><b>ابن طريقا واضحا للعميل</b>محتوى يقدم قيمة، تواصل دون بيع، خدمة أولى سهلة، ثم العرض الكبير.</li>
+      </ol>
+    </section>
+
+    <section id="s9">
+      <span class="k">التمرين</span>
+      <h2>ابن عرضك الآن</h2>
+      <p>املأ الخانات، وشاهد عرضك مكتوبا بجملة واحدة واضحة.</p>
+      <div class="card">
+        <div class="f"><label for="b1">ما الخدمة؟</label><input id="b1" placeholder="مثلا: برنامج 12 أسبوع للتغذية"></div>
+        <div class="f"><label for="b2">ما المشكلة التي تحلها أو التحول الذي تحققه؟</label><textarea id="b2" placeholder="مثلا: نزول في الوزن بنظام مناسب دون حرمان"></textarea></div>
+        <div class="f"><label for="b3">ما مدة الخدمة؟</label><input id="b3" placeholder="مثلا: 12 أسبوع"></div>
+        <div class="f"><label for="b4">ماذا يحصل العميل أيضا؟</label><input id="b4" placeholder="مثلا: متابعة شخصية على الواتساب"></div>
+        <div class="f"><label for="b5">السعر الذي تطلبه</label><input id="b5" inputmode="decimal" placeholder="مثلا: 1,400$"></div>
+        <div id="offer" aria-live="polite">سيظهر عرضك هنا وأنت تكتب.</div>
+        <button class="btn" type="button" id="sendme">احفظ عرضي على الواتساب</button>
+        <p class="note" id="sendst" aria-live="polite"></p>
+        <button class="btn ghost" type="button" id="cp">انسخ العرض</button>
+      </div>
+      <p>إذا قرأت الجملة بصوت عال وشعرت أن السعر منطقي أمام النتيجة، فأنت على الطريق الصحيح. وإن لم يكن، فالخلل غالبا في القيمة، لا في الرقم.</p>
+    </section>
+  </main>
+
+  <div class="end"><div class="wrap">
+    <span class="k">وصلت إلى نهاية الدليل</span>
+    <h2>بقي سؤال واحد دون جواب: ما الرقم الصحيح لخدمتك أنت؟</h2>
+    <p>أظهر لك الدليل أين المشكلة. حسبت أنك قد تخسر <b style="color:#C9A35E" id="lm2">2,700</b> كل شهر. لكنك لا تعرف بعد:</p>
+    <ul class="gets">
+      <li>كم تكلفك ساعة العمل فعليا، بعد كل المصاريف</li>
+      <li>ما الحد الأدنى الذي يترك لك ربحا، وما السعر الذي يعكس قيمتك</li>
+      <li>كيف تعرض السعر أمام العميل، وبماذا ترد عندما يقول «السعر مرتفع»</li>
+    </ul>
+    <h2 style="font-size:clamp(22px,5.5vw,28px)">الدليل يعطيك الاتجاه. الكورس يعطيك المعادلة.</h2>
+    <p>في كورس «معادلة التسعير» تحسب سعرك خطوة بخطوة على أرقامك أنت: كم تكلفك الخدمة، كم يجب أن يبقى لك من ربح، كيف تبني باقة High Ticket، وكيف تعرض السعر أمام العميل بثقة ودون تراجع.</p>
+    <a class="btn" id="cta" href="https://rimayaqub.com/newminicourse?utm_source=daleel&utm_medium=guide&utm_campaign=daleel_end&utm_content=gcc">أريد معرفة الرقم الصحيح لخدمتي</a>
+    <div class="sign"><img src="../rima.jpg" alt="ريما يعقوب"><div><b>ريما يعقوب</b><br><span style="font-size:14px;color:#C9D5E8">مدربة ومستشارة أعمال</span></div></div>
+  </div></div>
+  <p class="foot">@rima_yaqub | hello@rimayaqub.com</p>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='daleel_lead';
+let store;try{store=localStorage}catch(e){store=null}
+
+/* Astronaut workflow: Daleel Pricing Guide - Lead + Emails */
+const LEAD_URL='https://services.leadconnectorhq.com/hooks/ucUOGrmset3yCmoZCEIc/webhook-trigger/cCamHhEtLtJpnIUExapc';
+const SRC='daleel-gcc';
+
+function openGuide(name){
+  $('#gate').hidden=true;$('#guide').hidden=false;
+  $('#nm').textContent=name?' '+name:'';
+  window.scrollTo(0,0);
+}
+try{const s=store&&JSON.parse(store.getItem(KEY)||'null');if(s&&s.name)openGuide(s.name);else if(new URLSearchParams(location.search).has('open'))openGuide('')}catch(e){}
+
+$('#lf').addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  const n=$('#n').value.trim(),e=$('#e').value.trim(),p=$('#p').value.trim();
+  if(!n){$('#er').textContent='اكتب اسمك';return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){$('#er').textContent='تأكد من الإيميل';return}
+  if(p.replace(/\D/g,'').length<8){$('#er').textContent='تأكد من رقم الواتساب';return}
+  $('#er').textContent='';
+  const bt=$('#lf button');bt.disabled=true;
+  let ok=false;
+  try{ok=(await fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,email:e,phone:p,service:'',source:SRC,utm:location.search})})).ok}catch(x){}
+  bt.disabled=false;
+  if(!ok){$('#er').textContent='تعذر الإرسال. حاول مرة أخرى';return}
+  try{fbq('track','Lead')}catch(x){}
+  try{store&&store.setItem(KEY,JSON.stringify({name:n,email:e}))}catch(x){}
+  openGuide(n);
+});
+
+/* progress */
+addEventListener('scroll',()=>{if($('#guide').hidden)return;const h=document.documentElement;$('#pb').style.width=Math.min(100,h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+/* quiz */
+const Q=[
+ {q:'عندما حددت سعرك، على ماذا اعتمدت أكثر؟',a:['نظرت كم يأخذ غيري','حسبت النتيجة التي يحصل عليها العميل']},
+ {q:'عندما يسألك أحدهم «لماذا هذا السعر؟»، ماذا تقول؟',a:['أقارن نفسي بالسوق أو أقدم خصما','أشرح ما الذي سيتغير لديه']},
+ {q:'ماذا تبيع عادة؟',a:['جلسة أو ساعة','باقة أو برنامج مع نتيجة واضحة']},
+ {q:'لو رفعت سعرك 30% غدا، هل يمكنك تبريره بالنتائج؟',a:['صعب، أخشى خسارة العملاء','نعم، النتائج تتحدث عن نفسها']}
+];
+const ans=[];
+$('#quiz').innerHTML=Q.map((x,i)=>`<div class="q"><p>${i+1}. ${x.q}</p><div class="opts">${x.a.map((t,j)=>`<button type="button" class="opt" aria-pressed="false" data-q="${i}" data-a="${j}">${t}</button>`).join('')}</div></div>`).join('');
+$('#quiz').addEventListener('click',ev=>{
+  const b=ev.target.closest('.opt');if(!b)return;
+  const i=+b.dataset.q;ans[i]=+b.dataset.a;
+  b.parentNode.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));
+  if(ans.filter(v=>v!==undefined).length===Q.length){
+    const v=ans.reduce((s,x)=>s+x,0),r=$('#qres');r.className='on';
+    r.innerHTML=v<=1?'<b>تسعيرك مبني على السوق، لا على قيمتك.</b><br>أي أن كل منافس يخفض سعره يؤثر عليك. الأقسام القادمة توضح لك كيف تنقل السعر إلى القيمة.'
+      :v<=2?'<b>أنت في المنتصف.</b><br>لديك وعي بالقيمة، لكن جزءا من سعرك ما زال مرتبطا بالسوق. ركز على قسم «من جلسة إلى باقة».'
+      :'<b>تسعيرك مبني على القيمة.</b><br>ممتاز. الخطوة التالية: باقة High Ticket واضحة. التمرين في نهاية الدليل لك.';
+  }
+});
+
+/* checklist */
+$('#cl').innerHTML=['هل يغطي الربح التكاليف والجهد الذي أبذله؟','هل شعرت أن السعر عادل مقابل ما أقدمه؟','هل رأى العملاء السعر منطقيا أمام النتيجة؟'].map((t,i)=>`<label class="chk"><input type="checkbox" id="c${i}"><span>${t}</span></label>`).join('');
+
+/* models */
+const M=[
+ {t:'بالساعة',f:'مناسب للاستشارات والمهام التي ليس لها وقت محدد.',d:'سهل، لكن دخلك محدود بساعات يومك.'},
+ {t:'سعر ثابت للمشروع',f:'مناسب لمشاريع مدتها ومهامها واضحة من البداية.',d:'يعرف العميل ماذا يدفع، وتعرف أنت ماذا تسلم.'},
+ {t:'اشتراك شهري',f:'دروس، تدريب، متابعة شهرية أو سنوية.',d:'يمنحك دخلا ثابتا كل شهر.'},
+ {t:'حسب القيمة',f:'عندما تكون النتيجة واضحة ولها أثر كبير على حياة العميل أو عمله.',d:'ينمو دخلك دون ربطه بعدد الساعات، ويبني ثقة طويلة.',best:1},
+ {t:'حسب النتيجة',f:'نسبة أو حوافز حسب تحقيق هدف محدد.',d:'جذاب للعميل، لكنه يحتاج إلى اتفاق واضح جدا على الهدف.'}
+];
+$('#models').innerHTML=M.map(m=>`<div class="model${m.best?' best':''}">${m.best?'<span class="pill">الأفضل غالبا</span>':''}<h3>${m.t}</h3><p class="fit">${m.f}</p><p>${m.d}</p></div>`).join('');
+const ms=$('#models'),step=()=>ms.firstElementChild.getBoundingClientRect().width+12;
+$('#mn').onclick=()=>ms.scrollBy({left:-step(),behavior:'smooth'});
+$('#mp').onclick=()=>ms.scrollBy({left:step(),behavior:'smooth'});
+ms.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')$('#mn').click();if(e.key==='ArrowRight')$('#mp').click()});
+
+/* builder */
+const ids=['b1','b2','b3','b4','b5'];
+function build(){
+  const v=ids.map(i=>$('#'+i).value.trim());
+  if(!v[0]&&!v[1]){$('#offer').textContent='سيظهر عرضك هنا وأنت تكتب.';return}
+  $('#offer').innerHTML=`<b>${esc(v[0]||'خدمتي')}</b>${v[2]?' خلال '+esc(v[2]):''}، للوصول إلى ${esc(v[1]||'النتيجة التي تريدها')}${v[3]?'، ومعها '+esc(v[3]):''}.${v[4]?' الاستثمار: '+esc(v[4])+'.':''}`;
+}
+ids.forEach(i=>{const el=$('#'+i);try{const s=store&&store.getItem('daleel_'+i);if(s)el.value=s}catch(e){}el.addEventListener('input',()=>{try{store&&store.setItem('daleel_'+i,el.value)}catch(e){}build()})});
+build();
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText($('#offer').textContent);$('#cp').textContent='تم النسخ'}catch(e){$('#cp').textContent='انسخ يدويا من المربع'}setTimeout(()=>$('#cp').textContent='انسخ العرض',1800)};
+/* loss calculator */
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+let lossM=0;
+function loss(){
+  const pr=parseFloat($('#l1').value.replace(/,/g,''))||0,c=parseFloat($('#l2').value.replace(/,/g,''))||0,pc=+$('#l3').value;
+  $('#l3v').textContent=pc;lossM=pr*c*pc/100;
+  $('#lm').textContent=fmt(lossM);$('#ly').textContent=fmt(lossM*12);$('#lm2').textContent=fmt(lossM);
+}
+['l1','l2','l3'].forEach(i=>$('#'+i).addEventListener('input',loss));loss();
+
+/* save the offer: opens WhatsApp with the text, the visitor picks the chat */
+$('#sendme').onclick=()=>{
+  if(!$('#b1').value.trim()&&!$('#b2').value.trim()){$('#sendst').textContent='املأ الخانات أعلاه أولا';return}
+  window.open('https://wa.me/?text='+encodeURIComponent($('#offer').textContent),'_blank','noopener');
+};
+}
+</script>
+</body>
+</html>
