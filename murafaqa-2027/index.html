@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مرافقة 2027</title>
+<meta name="description" content="مرافقة شخصية لثلاثة أشهر لأصحاب البزنس ومقدمي الخدمات، عشان تكبر البزنس على نظام دخل واضح.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#1f4e85;--deep:#173c69;--sand:#e9dabf;--ink:#18304f;--bg:#f8f1e5;--card:#fffcf6;--mute:#4b5b70}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Cairo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"El Messiri",Cairo,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(32px,6vw,50px);color:var(--deep)}
+h2{font-size:clamp(26px,4vw,36px)}
+p{margin:0 0 .9em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.narrow{max-width:680px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.hero{background:var(--sand);color:var(--ink);padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;padding-top:48px}
+.hero .tag{color:var(--blue);font-weight:700;font-size:18px;margin-bottom:10px}
+.hero .lead{font-size:19px;color:var(--ink);max-width:34em}
+.hero img{width:100%;display:block;border-radius:18px 18px 0 0;align-self:end;object-fit:cover;aspect-ratio:4/4.6}
+.btn{display:inline-block;background:var(--blue);color:#fff;font:700 18px Cairo,sans-serif;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:48px}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.formbox .btn{background:var(--sand);color:var(--deep)}
+.formbox :focus-visible{outline-color:#fff}
+.hero .btn{margin:8px 0 48px}
+.short p{font-size:19px}
+.short strong{color:var(--blue)}
+.band{background:var(--blue);color:#f8f1e5}
+.band h2,.results h2{color:#fff}
+.out{display:grid;gap:18px;margin-top:24px}
+.out div{background:var(--card);border-radius:16px;padding:20px 22px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.out b{display:block;font-family:"El Messiri",serif;font-size:21px;margin-bottom:4px}
+.out span{color:var(--mute)}
+.results{background:radial-gradient(120% 90% at 50% 0,#2a62a3 0,var(--blue) 45%,var(--deep) 100%);padding:84px 0}
+.results h2{text-align:center;font-size:clamp(30px,5vw,46px)}
+.screen{max-width:960px;margin:36px auto 0;background:#0b1f39;border:10px solid #081629;border-radius:24px;box-shadow:0 0 0 1px rgba(233,218,191,.45),0 34px 80px rgba(6,20,40,.5);overflow:hidden}
+.stand{width:150px;height:44px;margin:0 auto;background:linear-gradient(#081629,#12294a);clip-path:polygon(18% 0,82% 0,92% 100%,8% 100%)}
+.foot{width:270px;height:9px;margin:0 auto 6px;border-radius:9px 9px 3px 3px;background:#0b1f39;box-shadow:0 0 0 1px rgba(233,218,191,.25)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:#10294b;border-bottom:1px solid rgba(233,218,191,.16)}
+.bar b{font-size:16px;color:#f3e4c6}
+.bar i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#e9dabf;margin-inline-start:6px;opacity:.85}.bar i:nth-child(2){opacity:.5}.bar i:nth-child(3){opacity:.25}
+.nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;padding:16px}
+.nums>div{grid-column:span 3;background:linear-gradient(170deg,#173a66,#122e53);border:1px solid rgba(233,218,191,.16);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+.nums .w{grid-column:span 4}.nums .s{grid-column:span 2}
+.nums .total{grid-column:1/-1;background:linear-gradient(120deg,#f3e6cd,#dcc79f);border:0;align-items:center;text-align:center;padding:26px 22px}
+.nums .total .t{color:#173c69;font-weight:700;font-size:19px}.nums .total .sm{font-weight:400;font-size:14.5px}
+.nums .total .big{color:#143558;justify-content:center;flex-wrap:wrap;margin:4px 0}.nums .total .n{font-size:clamp(48px,8vw,88px)}
+.nums .t{color:#f0e7d8;font-size:15.5px;line-height:1.6}
+.nums .big{display:flex;align-items:baseline;gap:8px;color:#f3e4c6;font-weight:700;line-height:1.2;margin:2px 0 10px}
+.nums .n{font-size:clamp(38px,5.4vw,56px);font-variant-numeric:tabular-nums}
+.nums .u{font-size:20px}
+.viz{margin-top:auto;padding-top:12px}
+.plot{position:relative;direction:ltr;height:150px;background:repeating-linear-gradient(to top,rgba(233,218,191,.13) 0 1px,transparent 1px 37px)}
+.plot svg{position:absolute;inset:0;width:100%;height:100%}
+.plot .ln{fill:none;stroke:#f3e4c6;stroke-width:4;vector-effect:non-scaling-stroke}
+.plot .ar{fill:rgba(233,218,191,.16)}
+.plot span{position:absolute;direction:rtl;font-size:14px;line-height:1.4;color:#f0e7d8}
+.plot em{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#f3e4c6;border:3px solid #173a66}
+.steps{display:grid;gap:9px;margin:0;padding:0;list-style:none;font-size:15px;color:#f0e7d8}
+.steps li{display:flex;align-items:center;gap:9px;background:rgba(8,22,41,.45);border-radius:10px;padding:8px 12px}
+.steps li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#e9dabf;color:#173c69;font:700 13px/22px Cairo,sans-serif;text-align:center}
+.cmp{display:grid;gap:10px;font-size:14px;color:#f0e7d8}
+.cmp u{display:block;text-decoration:none;height:16px;border-radius:8px;margin-top:4px;background:#8db8e6}
+.cmp div:last-child u{background:#e9dabf}
+.weeks{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.weeks i{height:34px;border-radius:8px;background:#e9dabf}
+.sold{display:inline-block;align-self:flex-start;background:#e9dabf;color:#173c69;font-weight:700;font-size:14px;border-radius:999px;padding:3px 14px;margin-top:12px}
+.cover{clip-path:inset(-10px calc((1 - var(--k,1))*100%) -10px 0)}
+.end,.sold{opacity:clamp(0,(var(--k,1) - .9)*10,1)}
+.steps li{opacity:clamp(0,(var(--k,1) - var(--i)*.3)*5,1)}
+.cmp u{transform:scaleX(var(--k,1));transform-origin:right}
+.weeks i{opacity:clamp(.14,var(--k,1)*6 - var(--i),1)}
+.results .small{text-align:center}
+@media(max-width:700px){.nums>div,.nums .w,.nums .s{grid-column:1/-1;padding:18px}.nums{padding:12px;gap:12px}.screen{border-width:7px;border-radius:20px}.nums .n{font-size:46px}.nums .total .n{font-size:42px}.nums .total .u{font-size:16px}.nums .total .big{gap:6px;flex-wrap:nowrap}.nums .total .t{font-size:17px}.nums .total .sm{font-size:14px}}
+.vids{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;margin-top:26px;align-items:start}
+.vids>div{display:grid;gap:32px}
+figure{margin:0}
+figure video{width:100%;height:auto;display:block;border-radius:16px;background:#000}
+figcaption{padding-top:12px}
+figcaption b{display:block;font-size:19px;color:var(--deep);line-height:1.5}
+figcaption span{color:var(--mute);font-size:15px}
+.fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:20px}
+.fit div{background:var(--card);border-radius:16px;padding:22px}
+.fit h3{margin:0 0 8px;font-size:19px}
+.fit ul{margin:0;padding-inline-start:20px}
+.about{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px;align-items:center}
+.about img{width:100%;border-radius:18px;display:block}
+.formbox{background:var(--blue);color:#f8f1e5}
+.formbox h2{color:#fff}
+.note{color:var(--sand);font-weight:700}
+.small{font-size:13px;color:#e0d6c4}
+footer{background:var(--deep);color:#e0d6c4;text-align:center;padding:24px;font-size:14px}
+@media(max-width:760px){.hero .wrap,.about,.vids{grid-template-columns:minmax(0,1fr)}.hero img{max-width:340px;margin:0 auto}.hero .wrap{padding-top:36px;text-align:center}.hero .lead{margin-inline:auto}.hero .btn{margin-bottom:28px}.about img{max-width:300px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+<link rel="canonical" href="https://masterclass.rimayaqub.com/murafaqa-2027/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://masterclass.rimayaqub.com/murafaqa-2027/">
+<meta property="og:title" content="مرافقة 2027 مع ريما يعقوب">
+<meta property="og:description" content="2027 مش لازم تكون نسخة ثانية من 2026. مرافقة شخصية لثلاثة أشهر.">
+<meta property="og:image" content="https://masterclass.rimayaqub.com/murafaqa-2027/rima.jpg">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','914783969729003');fbq('track','PageView');
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag">مرافقة <bdi>2027</bdi>، لمدة <bdi>3</bdi> أشهر</div>
+      <h1>2027 مش لازم تكون نسخة ثانية من 2026</h1>
+      <p class="lead">مرافقة شخصية لثلاثة أشهر لأصحاب البزنس ومقدمي الخدمات، عشان تكبر البزنس على نظام دخل واضح، مش على الصدفة.</p>
+      <a class="btn cal" href="https://pay.rimayaqub.com/widget/bookings/rima-program-call?utm_source=murafaqa_page&amp;utm_campaign=murafaqa_2027">بدي أسجل</a>
+    </div>
+    <img src="rima.jpg" alt="ريما يعقوب">
+  </div>
+</header>
+
+<section>
+  <div class="narrow short">
+    <p>تعلمت، استثمرت بحالك، وعندك خبرة حقيقية.</p>
+    <p>والعملاء بيحبوا شغلك.</p>
+    <p>بس الدخل لسا بيطلع وبينزل من شهر لشهر،<br>والكالندر يوم مليان ويوم فاضي.</p>
+    <p>وآخر الشهر بتسأل حالك: <strong>وين راحت المصاري؟</strong></p>
+    <p>المشكلة مش فيك. البزنس بده استراتيجية ونظام.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>اللي بيكبر البزنس مش اللي بتفكر فيه</h2>
+    <p>اللي بيفرق هو حدا يشوف البزنس تبعك من برا، يعرف وين الدخل بيضيع، ويبني معك خطة على مقاسك، خطوة بخطوة، لحد ما يصير في نظام بيشتغل.</p>
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2>شو بيتغير خلال 3 أشهر</h2>
+    <div class="out">
+      <div><b>وضوح</b><span>بتعرف بالضبط مين عميلك، شو النتيجة اللي بيشتريها، وقديش لازم تبيع عشان توصل للدخل اللي بدك اياه.</span></div>
+      <div><b>عرض بقيمة أعلى</b><span>بدل ما تبيع جلسة جلسة، بيصير عندك مسار واضح بسعر بيعكس خبرتك.</span></div>
+      <div><b>نظام دخل</b><span>بتعرف أرقام البزنس، وين المصاري رايحة، وكيف تبني دخل مستقر شهر ورا شهر.</span></div>
+    </div>
+    <p style="margin-top:26px">مش كورس مسجل. مرافقة شخصية، معي، على البزنس تبعك أنت.</p>
+  </div>
+</section>
+
+<section class="results">
+  <div class="wrap">
+    <h2>لما الطريق صار واضح</h2>
+    <div class="screen">
+      <div class="bar"><b>لوحة المبيعات</b><span aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="nums">
+        <div class="total tile"><span class="t">زيادة بالدخل خلال سنة عند 6 عملاء مع بعض</span><div class="big"><span class="u">أكثر من</span><bdi class="n" dir="ltr" data-from="0" data-to="180000">180,000</bdi><span class="u">شيكل</span></div><span class="t sm">مجموع الأشهر اللي عنا أرقامها، لحد 12 شهر لكل عميل، مقارنة بدخلهم قبل المرافقة. دخل أو مبيعات</span></div>
+        <div class="w tile"><span class="t">أفضل شهر لعميل خلال المرافقة</span><div class="big"><bdi class="n" dir="ltr" data-from="22473" data-to="40534">40,534</bdi><span class="u">شيكل</span></div>
+          <div class="viz"><div class="plot"><div class="cover" style="position:absolute;inset:0"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M6 59.1L94 26.3V100H6Z"/><path class="ln" d="M6 59.1L94 26.3"/></svg></div><em style="left:6%;top:59.1%"></em><em class="end" style="left:94%;top:26.3%"></em><span style="left:4%;top:70%">معدل 6 أشهر قبل المرافقة: 22,473</span><span class="end" style="right:4%;top:40%">40,534</span></div></div></div>
+        <div class="s tile"><span class="t">من أول مقابلة بيع</span><div class="big"><bdi class="n" dir="ltr" data-from="0" data-to="15000">15,000</bdi></div>
+          <div class="viz"><ul class="steps"><li style="--i:0">بناء العرض</li><li style="--i:1">مقابلة بيع</li><li style="--i:2">تم الإغلاق</li></ul></div></div>
+        <div class="tile"><span class="t">مبيعات عميلة بآخر شهر، بعد انتهاء المرافقة</span><div class="big"><bdi class="n" dir="ltr" data-from="3000" data-to="21470">21,470</bdi><span class="u">شيكل</span></div>
+          <div class="viz cmp"><div>قبل المرافقة: 2,000 إلى 3,000 شيكل بالشهر<u style="width:14%"></u></div><div>آخر شهر: 21,470 شيكل<u style="width:100%"></u></div></div></div>
+        <div class="tile"><span class="t">عميل باع عقار خلال المرافقة</span><div class="big"><bdi class="n" dir="ltr" data-from="0" data-to="6">6</bdi><span class="u">أسابيع</span></div>
+          <div class="viz"><div class="weeks" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i></div><span class="sold">تم البيع</span></div></div>
+      </div>
+    </div>
+    <div class="stand"></div><div class="foot"></div>
+    <p class="small" style="margin-top:20px">النتائج بتختلف من بزنس لبزنس وبتعتمد على الشغل والالتزام.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>اسمع منهم</h2>
+    <div class="vids">
+      <figure><video controls preload="none" playsinline width="600" height="1066" poster="poster-center.jpg" src="video-center.mp4"></video><figcaption><b>صار عندي زبائن أقل، ودخل أعلى</b><span>صاحبة سبا ومركز علاجات</span></figcaption></figure>
+      <div>
+        <figure><video controls preload="none" playsinline width="1080" height="500" poster="poster-studio.jpg" src="video-studio.mp4"></video><figcaption><b>«زاد عدد المشتركين بنسبة 30%»</b><span>صاحب استوديو رياضة</span></figcaption></figure>
+        <figure><video controls preload="none" playsinline width="720" height="600" poster="poster-beauty.jpg" src="video-beauty.mp4"></video><figcaption><b>«مع المرافقة هاي تقدمت بشكل كثير كبير»</b><span>خبيرة تجميل</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>لمين هاي المرافقة؟</h2>
+    <div class="fit">
+      <div><h3>مناسبة إلك إذا</h3><ul><li>عندك بزنس خدمات شغال: علاج، تجميل، تدريب، استشارة</li><li>عندك خبرة وعملاء، بس الدخل مش ثابت</li><li>جاهز تشتغل على البزنس 3 أشهر بجدية</li></ul></div>
+      <div><h3>مش مناسبة إذا</h3><ul><li>بتبيع منتجات</li><li>لسا ما بلشت البزنس</li><li>بتدور على حل سريع بدون التزام</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap about">
+    <img src="rima.jpg" alt="ريما يعقوب">
+    <div>
+      <h2>أنا ريما يعقوب</h2>
+      <p>مدربة ومستشارة أعمال. من 7 سنين برافق أصحاب وصاحبات بزنس، وأكثر من 40 بزنس مروا عندي.</p>
+      <p>أنا مش بس بحكي عن تسويق. ببني مع كل عميل الأرقام، العرض، والنظام اللي بيخلي البزنس يكبر ويربح.</p>
+    </div>
+  </div>
+</section>
+
+<section class="formbox" id="join">
+  <div class="narrow">
+    <h2>احجز مكالمة ملائمة لمرافقة 2027</h2>
+    <p>عدد الأماكن محدود، لأنها مرافقة شخصية. الخطوة الأولى مكالمة قصيرة، نشوف فيها إذا المرافقة مناسبة للبزنس تبعك.</p>
+    <p class="note">أفضلية لمن يسجل حتى 31.12</p>
+    <a class="btn cal" href="https://pay.rimayaqub.com/widget/bookings/rima-program-call?utm_source=murafaqa_page&amp;utm_campaign=murafaqa_2027" style="margin-top:12px">اختار موعد للمكالمة</a>
+  </div>
+</section>
+
+<footer>ريما يعقوب · مدربة ومستشارة أعمال</footer>
+
+<script>
+{
+  const els=[...document.querySelectorAll('.nums .n')],fmt=v=>Math.round(v).toLocaleString('en-US');
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    els.forEach(e=>{e.style.minWidth=e.offsetWidth+'px';e.style.textAlign='right';e.textContent=fmt(+e.dataset.from);e.closest('.tile').style.setProperty('--k',0)});
+    const run=(e,i)=>{const a=+e.dataset.from,b=+e.dataset.to,d=2200,t0=performance.now()+i*180;
+      const f=t=>{const k=Math.min(1,Math.max(0,(t-t0)/d)),q=1-Math.pow(1-k,3);e.textContent=fmt(a+(b-a)*q);e.closest('.tile').style.setProperty('--k',q);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+    const io=new IntersectionObserver(x=>x.forEach(o=>{if(o.isIntersecting){io.unobserve(o.target);run(o.target,els.indexOf(o.target)%2)}}),{threshold:.6});
+    els.forEach(e=>io.observe(e));
+  }
+}
+</script>
+<script>
+{
+  const q=new URLSearchParams(location.search);
+  document.querySelectorAll('a.cal').forEach(a=>{
+    const u=new URL(a.href);q.forEach((v,k)=>{if(/^(utm_|fbclid)/.test(k))u.searchParams.set(k,v)});a.href=u;
+    a.addEventListener('click',()=>{try{fbq('track','Contact',{content_name:'Murafaqa 2027 Calendar'})}catch(e){}});
+  });
+}
+</script>
+</body>
+</html>
