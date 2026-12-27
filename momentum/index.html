@@ -60,6 +60,8 @@ p{margin:0 0 12px;max-width:62ch}
 .quotes{grid-template-columns:1fr}
 .q.wide{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:center}
 .q.wide video{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;display:block}
+.q.wide.ib{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+.q.wide.ib video{aspect-ratio:4/5}
 .cap{padding:12px 14px}
 .cap b{display:block;font-size:17px}
 .cap span{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
@@ -89,7 +91,7 @@ footer{text-align:center;font-size:14px;color:var(--mute);padding:24px 16px}
 .q p{text-wrap:pretty;line-height:1.75}
 .q:not(.wide)::before{content:"”";font:900 64px/0.6 Cairo,serif;color:var(--or);margin-bottom:14px}
 @media(max-width:900px){.route{grid-template-columns:repeat(2,minmax(0,1fr))}.route::before{display:none}}
-@media(max-width:760px){.hero,.two,.about,.fit{grid-template-columns:1fr}.hero .photo{order:-1;aspect-ratio:4/3}.vids,.quotes,.q.wide{grid-template-columns:1fr}.vids{max-width:340px;margin-inline:auto}}
+@media(max-width:760px){.hero,.two,.about,.fit{grid-template-columns:1fr}.hero .photo{order:-1;aspect-ratio:4/3}.vids,.quotes,.q.wide,.q.wide.ib{grid-template-columns:1fr}.vids{max-width:340px;margin-inline:auto}}
 @media(max-width:480px){.route{grid-template-columns:1fr}}
 @media(max-width:900px){.route.r3{grid-template-columns:1fr}.vids{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
 .date{display:inline-block;background:var(--sage);border-radius:10px;padding:8px 16px;font-weight:800;margin:0 0 16px}
@@ -174,6 +176,7 @@ fbq('init','914783969729003');fbq('track','PageView');
     <div class="vid"><video src="spa.mp4" poster="spa.jpg" controls playsinline preload="none"></video><div class="cap"><b>صاحبة مركز علاجات</b><span>مركز علاجات وسبا</span><p>كان في حركة ودخل، بس ولا مرة حست بالاكتفاء. اليوم عندها زبائن أقل ودخل أعلى، وجرأة تطلّع على الأرقام.</p></div></div>
   </div>
   <div class="quotes">
+    <div class="q wide ib"><video src="ibtisam.mp4" poster="ibtisam.jpg" controls playsinline preload="none"></video><div><b>ابتسام، بعد 4 شهور مرافقة</b><span>مستشارة زوجية</span><p>كانت تشتغل من جلسة لجلسة، وما بتعرف إذا العميل راح يكمّل. اليوم عندها مسارات مهنية واضحة، لكل مسار أهداف ومدة وتكلفة، والدفع المسبق بيعزز الالتزام.</p></div></div>
     <div class="q wide"><video src="marwa.mp4" poster="marwa.jpg" controls playsinline preload="none"></video><div><b>مروى</b><span>صاحبة شركة تصوير وإنتاج</span><p>كانت تشتغل ساعات طويلة وآخر الشهر الدخل مش موجود. ركّزت بالخدمات اللي بتجيب دخل، وبنت كل خدمة كخدمة كاملة بتبيع نتيجة. رفعت أسعارها مرتين لثلاث مرات رغم الخوف، والزبائن تقبّلوا السعر.</p></div></div>
   </div>
 </div></section>
