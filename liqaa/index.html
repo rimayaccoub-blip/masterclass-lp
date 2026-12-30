@@ -30,7 +30,7 @@ h2{color:var(--gold);font-size:clamp(23px,5vw,32px);line-height:1.4;margin:0 0 8
 <p class="brand">ريما يعقوب، مستشارة استراتيجية للبزنس</p>
 <h1>تسجيل اللقاء: خطة واضحة لبزنسك لأول <bdi>90</bdi> يوم من <bdi>2027</bdi></h1>
 <p class="lead"><bdi>39</bdi> دقيقة شغل على البزنس تبعك. جهز ورقة وقلم، واكتب الأرقام تبعتك وإنت بتحضر.</p>
-<p class="until" id="until">التسجيل مفتوح حتى الأحد <bdi>3.1</bdi> الساعة <bdi>22:00</bdi> بتوقيت القدس</p>
+<p class="until" id="until">التسجيل مفتوح حتى السبت <bdi>2.1</bdi> الساعة <bdi>20:00</bdi> بتوقيت القدس</p>
 <video id="v" controls playsinline preload="metadata" poster="poster.jpg" data-src="replay.mp4"></video>
 <section class="offer" id="offer">
   <h2>جلسة على البزنس تبعك</h2>
@@ -43,8 +43,8 @@ h2{color:var(--gold);font-size:clamp(23px,5vw,32px);line-height:1.4;margin:0 0 8
 </main>
 <script>
 (function(){
-  // فتح: الجمعة 1.1.2027 08:00، إغلاق: الأحد 3.1.2027 22:00 بتوقيت القدس
-  var open=Date.parse('2027-01-01T08:00:00+02:00'),close=Date.parse('2027-01-03T22:00:00+02:00'),now=Date.now();
+  // فتح: الجمعة 1.1.2027 08:00، إغلاق: السبت 2.1.2027 20:00 بتوقيت القدس
+  var open=Date.parse('2027-01-01T08:00:00+02:00'),close=Date.parse('2027-01-02T20:00:00+02:00'),now=Date.now();
   var v=document.getElementById('v'),u=document.getElementById('until'),o=document.getElementById('offer'),l=document.querySelector('.lead');
   function shut(t){v.pause();v.removeAttribute('src');v.hidden=true;o.hidden=true;l.hidden=true;u.textContent=t}
   if(now<open)return shut('التسجيل يفتح يوم الجمعة 1.1 الساعة 08:00 بتوقيت القدس.');
