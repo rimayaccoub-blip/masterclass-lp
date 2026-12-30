@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جلسة على البزنس تبعك | ريما يعقوب</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#2B1D16; --copper:#6E4A35; --copper-d:#573827; --sand:#F1E9DE; --line:#DDCFBD;
+    --text:#3A2A21; --muted:#75624F; --white:#FFFDF9; --ok:#1F6F6B; --err:#A33A2B;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;background:var(--sand);color:var(--text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:620px;margin:0 auto;padding:28px 18px 60px}
+  .brand{font-family:Alexandria,Tahoma,sans-serif;font-weight:700;color:var(--copper);font-size:15px;margin:0 0 8px}
+  h1{font-family:Alexandria,Tahoma,sans-serif;font-weight:800;color:var(--navy);font-size:clamp(26px,7vw,34px);line-height:1.35;margin:0 0 12px}
+  .intro{background:var(--white);border-right:5px solid var(--copper);border-radius:12px;padding:14px 16px;margin:0 0 26px;color:var(--text)}
+  .intro b{color:var(--navy)}
+  form{display:flex;flex-direction:column;gap:22px}
+  .q{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+  .q.bad{border-color:var(--err)}
+  .ql{display:block;font-weight:700;color:var(--navy);font-size:18px;margin:0 0 4px}
+  .qn{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--navy);color:var(--white);font-size:14px;margin-left:8px;font-family:Alexandria,sans-serif}
+  .hint{color:var(--muted);font-size:14.5px;margin:0 0 10px}
+  input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;margin-top:8px;outline:none}
+  input:focus,textarea:focus{border-color:var(--copper)}
+  textarea{min-height:96px;resize:vertical}
+  .sub{font-size:15px;font-weight:600;color:var(--navy);margin:12px 0 0}
+  .opts{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+  .opt{position:relative;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:12px 13px;cursor:pointer;background:#fff;min-height:48px}
+  .opt input{position:absolute;opacity:0;pointer-events:none}
+  .dot{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #B9AA97;background:#fff}
+  .opt:has(input:checked){border-color:var(--copper);background:#F8F1E6}
+  .opt:has(input:checked) .dot{border-color:var(--copper);box-shadow:inset 0 0 0 4px #fff;background:var(--copper)}
+  .opt:has(input:focus-visible){outline:2px solid var(--copper);outline-offset:2px}
+  .opt span.t{direction:rtl;unicode-bidi:plaintext}
+  .err{display:none;color:var(--err);font-size:14px;margin:8px 0 0}
+  .q.bad .err{display:block}
+  .btn{display:block;width:100%;font-family:Alexandria,Tahoma,sans-serif;font-weight:700;font-size:19px;color:var(--white);background:var(--copper);border:0;border-radius:12px;padding:16px;cursor:pointer;text-align:center;text-decoration:none}
+  .btn:hover{background:var(--copper-d)}
+  .btn[disabled]{opacity:.6;cursor:wait}
+  .note{color:var(--muted);font-size:13.5px;text-align:center;margin:4px 0 0}
+  .done{display:none;text-align:center;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:34px 20px}
+  .done h2{font-family:Alexandria,Tahoma,sans-serif;color:var(--navy);font-size:26px;margin:0 0 10px}
+  .done p{margin:0 0 22px}
+  .tick{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;font-size:34px;line-height:64px;margin:0 auto 16px}
+  bdi{unicode-bidi:isolate}
+  .brand,.done h2{color:#94701C!important}
+  .price{font-family:Alexandria,Tahoma,sans-serif;font-weight:800;color:var(--navy);font-size:30px;margin:0 0 4px!important}
+  .price s{font-size:18px;font-weight:500;color:var(--muted)}
+  .opt small{display:block;text-align:right;color:var(--muted);font-size:14px}
+  .pay{margin:0 0 12px}
+  .btn.alt{background:#fff;color:var(--copper);border:2px solid var(--copper)}
+  .btn.alt:hover{background:#F8F1E6}
+  .back{background:#F8F1E6;border-radius:12px;padding:12px 14px;margin:18px 0 0!important;font-size:16px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="brand">لقاء «خطة لأول 90 يوم» مع ريما يعقوب</p>
+
+  <section id="formView">
+    <h1>جلسة على البزنس تبعك</h1>
+    <p class="intro"><b><bdi>50</bdi> دقيقة مع ريما</b>، على أرقامك وخدماتك إنت. جاوب على <bdi>6</bdi> أسئلة قصيرة عشان ريما تجهّز للجلسة، وبعدها بتوصل للدفع.</p>
+
+    <form id="fitForm" novalidate>
+      <div class="q" data-q="contact"><span class="ql"><span class="qn">1</span>كيف بنتواصل معك؟</span>
+<input type="text" name="name" autocomplete="name" placeholder="الاسم" aria-label="الاسم">
+<input type="tel" name="phone" autocomplete="tel" dir="ltr" style="text-align:right" placeholder="رقم الواتساب مع مقدمة الدولة" aria-label="رقم الواتساب">
+<input type="email" name="email" autocomplete="email" dir="ltr" style="text-align:right" placeholder="البريد الإلكتروني" aria-label="البريد الإلكتروني">
+<p class="err">اكتب الاسم، رقم واتساب وبريد إلكتروني صحيح.</p></div>
+<div class="q" data-q="service"><label class="ql" for="service"><span class="qn">2</span>شو الخدمة اللي بتقدمها؟</label><input type="text" id="service" name="service"><p class="err">هاد السؤال مطلوب.</p></div>
+<div class="q" data-q="sales" role="radiogroup" aria-labelledby="l_sales"><span class="ql" id="l_sales"><span class="qn">3</span>كم متوسط دخل البزنس بالشهر، قبل المصاريف؟</span><div class="opts"><label class="opt"><input type="radio" name="sales" value="أقل من 10,000 ₪"><span class="dot"></span><span class="t">أقل من <bdi>10,000 ₪</bdi><small dir="ltr">$3,000</small></span></label><label class="opt"><input type="radio" name="sales" value="10,000 - 20,000 ₪"><span class="dot"></span><span class="t">من <bdi>10,000</bdi> لـ <bdi>20,000 ₪</bdi><small dir="ltr">$3,000 - $6,500</small></span></label><label class="opt"><input type="radio" name="sales" value="20,000 - 50,000 ₪"><span class="dot"></span><span class="t">من <bdi>20,000</bdi> لـ <bdi>50,000 ₪</bdi><small dir="ltr">$6,500 - $16,000</small></span></label><label class="opt"><input type="radio" name="sales" value="فوق 50,000 ₪"><span class="dot"></span><span class="t">فوق <bdi>50,000 ₪</bdi><small dir="ltr">$16,000</small></span></label></div><p class="err">اختار إجابة وحدة.</p></div>
+<div class="q" data-q="problem" role="radiogroup" aria-labelledby="l_problem"><span class="ql" id="l_problem"><span class="qn">4</span>شو أكثر إشي موقف البزنس اليوم؟</span><div class="opts"><label class="opt"><input type="radio" name="problem" value="مش عارف أرقامي ووين بروح الربح"><span class="dot"></span><span class="t">مش عارف أرقامي ووين بروح الربح</span></label><label class="opt"><input type="radio" name="problem" value="ما في عملاء كفاية"><span class="dot"></span><span class="t">ما في عملاء كفاية</span></label><label class="opt"><input type="radio" name="problem" value="في استفسارات بس قليل بيشتروا"><span class="dot"></span><span class="t">في استفسارات بس قليل بيشتروا</span></label><label class="opt"><input type="radio" name="problem" value="كل الشغل علي وما في نظام"><span class="dot"></span><span class="t">كل الشغل علي وما في نظام</span></label></div><p class="err">اختار إجابة وحدة.</p></div>
+<div class="q" data-q="goal"><label class="ql" for="goal"><span class="qn">5</span>شو الرقم اللي بدك توصله بأول <bdi>90</bdi> يوم من <bdi>2027</bdi>؟</label><textarea id="goal" name="goal"></textarea><p class="err">هاد السؤال مطلوب.</p></div>
+<div class="q" data-q="ready" role="radiogroup" aria-labelledby="l_ready"><span class="ql" id="l_ready"><span class="qn">6</span>إيمتى بدك تبدأ؟</span><div class="opts"><label class="opt"><input type="radio" name="ready" value="هالأسبوع"><span class="dot"></span><span class="t">هالأسبوع</span></label><label class="opt"><input type="radio" name="ready" value="خلال شهر"><span class="dot"></span><span class="t">خلال شهر</span></label><label class="opt"><input type="radio" name="ready" value="لسا بفكر"><span class="dot"></span><span class="t">لسا بفكر</span></label></div><p class="err">اختار إجابة وحدة.</p></div>
+<button type="submit" class="btn" id="sendBtn">كمّل للدفع</button>
+      <p class="note">معلوماتك بتوصل لريما بس، وما بتنشارك مع حدا.</p>
+    </form>
+  </section>
+
+  <section class="done" id="done" aria-live="polite">
+    <div class="tick">✓</div>
+    <h2>وصلت إجاباتك</h2>
+    <p>ضل خطوة وحدة: الدفع. بعده بنبعتلك رابط لاختيار الموعد.</p>
+    <p class="price"><bdi>349 ₪</bdi> <s>بدل <bdi>590 ₪</bdi></s></p>
+    <div class="pay"><a class="btn" id="payIls" href="https://mrng.to/BTDUKquWxv">الدفع بالشيكل</a></div>
+    <div id="usdBox"><p class="price" style="margin-top:22px!important"><bdi>$110</bdi> <s>بدل <bdi>$199</bdi></s></p>
+    <div class="pay"><a class="btn alt" id="payUsd" href="#">الدفع بالدولار</a></div></div>
+    <p class="back">إذا كملت معنا، تكلفة الجلسة بترجعلك بالكامل.</p>
+  </section>
+</main>
+
+<script>
+/* ===== الإعدادات ===== */
+const CONFIG = {
+  // Apps Script (doPost). البيانات بتنبعت بجسم الطلب، مش بالرابط.
+  ENDPOINT: 'https://script.google.com/macros/s/AKfycbztxXKfPrMwKGVh_PTvsWlA92i6FIFIdx-cvtfuLo0_EIHcpw6TIIZQtNzGx1yu1Sgn/exec',
+  // رابط الدفع بالدولار من أسترونات. طول ما هو فاضي، زر الدولار مخفي
+  PAY_USD: '',
+  SOURCE: 'لقاء 30.12 · جلسة 349',
+  SEND: true
+};
+
+const form = document.getElementById('fitForm');
+const val = n => (form.elements[n] && form.elements[n].value || '').trim();
+const radio = n => { const r = form.querySelector('input[name="'+n+'"]:checked'); return r ? r.value : ''; };
+const emailOk = e => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
+
+function collect(){
+  return { name:val('name'), phone:val('phone'), email:val('email'), service:val('service'),
+           sales:radio('sales'), problem:radio('problem'), goal:val('goal'), ready:radio('ready') };
+}
+
+function validate(a){
+  const bad = {
+    contact: !a.name || !emailOk(a.email) || a.phone.replace(/\D/g,'').length < 9,
+    service: !a.service, sales: !a.sales, problem: !a.problem, goal: !a.goal, ready: !a.ready
+  };
+  let first = null;
+  Object.keys(bad).forEach(k => {
+    const box = form.querySelector('[data-q="'+k+'"]');
+    box.classList.toggle('bad', bad[k]);
+    if (bad[k] && !first) first = box;
+  });
+  if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+  return !first;
+}
+
+function payload(a){
+  // أسماء الحقول = أعمدة الشيت الموجود
+  return {
+    'الاسم': a.name,
+    'الإيميل': a.email,
+    'نوع الخدمة': a.service + ' | واتساب: ' + a.phone,
+    'الدخل الشهري': a.sales,
+    'هدف الدخل الشهري': 'هدف 90 يوم: ' + a.goal + ' | المشكلة: ' + a.problem,
+    'الاستعداد للتغيير': 'متى يبدأ: ' + a.ready,
+    'الجاهزية للاستثمار': 'وصل لصفحة الدفع (لسا مش مؤكد إنه دفع)',
+    'الملاءمة': CONFIG.SOURCE,
+    _form: 'fit0612',
+    _booking: false,
+    _answers: [
+      ['الاسم', a.name], ['واتساب', a.phone], ['البريد الإلكتروني', a.email], ['الخدمة', a.service],
+      ['متوسط الدخل الشهري', a.sales], ['أكثر إشي موقف البزنس', a.problem],
+      ['الرقم لأول 90 يوم من 2027', a.goal], ['إيمتى بده يبدأ', a.ready], ['المصدر', CONFIG.SOURCE]
+    ]
+  };
+}
+
+form.addEventListener('input', e => { const q = e.target.closest('.q'); if (q) q.classList.remove('bad'); });
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const a = collect();
+  if (!validate(a)) return;
+  const btn = document.getElementById('sendBtn');
+  btn.disabled = true; btn.textContent = 'عم نبعت…';
+  if (CONFIG.SEND) {
+    try {
+      await fetch(CONFIG.ENDPOINT, { method:'POST', mode:'no-cors', keepalive:true,
+        headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload(a)) });
+    } catch (err) { console.warn('send failed', err); }
+  }
+  document.getElementById('formView').style.display = 'none';
+  if (CONFIG.PAY_USD) document.getElementById('payUsd').href = CONFIG.PAY_USD;
+  else document.getElementById('usdBox').style.display = 'none';
+  document.getElementById('done').style.display = 'block';
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>
