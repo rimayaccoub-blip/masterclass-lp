@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل اللقاء: خطة واضحة لأول 90 يوم | ريما يعقوب</title>
+<meta name="description" content="تسجيل لقاء خطة واضحة لبزنسك لأول 90 يوم من 2027 مع ريما يعقوب">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B1D16;--brown:#6E4A35;--brown-d:#573827;--gold:#94701C;--sand:#F1E9DE;--line:#DDCFBD;--muted:#75624F;--card:#FFFDF9}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);color:#3A2A21;font:400 18px/1.75 'IBM Plex Sans Arabic',Tahoma,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:30px 18px 64px}
+h1,h2,.btn,.price,.brand{font-family:Alexandria,Tahoma,sans-serif}
+.brand{color:var(--gold);font-weight:700;font-size:15px;margin:0 0 6px}
+h1{color:var(--ink);font-size:clamp(26px,5.6vw,42px);line-height:1.35;margin:0 0 10px}
+.lead{margin:0 0 22px;max-width:62ch}
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--ink);border-radius:14px;margin:0 0 30px}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 24px;text-align:center}
+h2{color:var(--gold);font-size:clamp(23px,5vw,32px);line-height:1.4;margin:0 0 8px}
+.offer p{margin:0 auto 14px;max-width:52ch}
+.btn{display:inline-block;width:100%;max-width:420px;background:var(--brown);color:#fff;font-weight:700;font-size:19px;border-radius:12px;padding:16px 20px;text-decoration:none;margin:4px 0 12px}
+.btn:hover{background:var(--brown-d)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.until{font-weight:600;color:var(--ink);margin:0 0 14px}.offer .note{font-weight:600;color:var(--ink);margin-bottom:6px}.offer .price{font-size:30px;font-weight:800;color:var(--ink);line-height:1.5}.price s{font-size:.62em;font-weight:500;color:var(--muted)}.price span{display:block;font-size:19px;font-weight:700}
+.small{font-size:15.5px;color:var(--muted)}bdi{unicode-bidi:isolate}[hidden]{display:none!important}
+</style>
+</head>
+<body><main class="w">
+<p class="brand">ريما يعقوب، مستشارة استراتيجية للبزنس</p>
+<h1>تسجيل اللقاء: خطة واضحة لبزنسك لأول <bdi>90</bdi> يوم من <bdi>2027</bdi></h1>
+<p class="lead"><bdi>39</bdi> دقيقة شغل على البزنس تبعك. جهز ورقة وقلم، واكتب الأرقام تبعتك وإنت بتحضر.</p>
+<p class="until" id="until">التسجيل مفتوح حتى الأحد <bdi>3.1</bdi> الساعة <bdi>22:00</bdi> بتوقيت القدس</p>
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg" data-src="replay.mp4"></video>
+<section class="offer" id="offer">
+  <h2>جلسة على البزنس تبعك</h2>
+  <p><bdi>50</bdi> دقيقة بنفتح فيها الأرقام سوا، وبنحدد استراتيجية أولية لتحسين النتائج.</p>
+  <p class="note">بعد الطلب على الجلسات، مددنا السعر الخاص لجلسة الاستراتيجية</p>
+  <p class="price"><bdi>349 ₪</bdi> <s><bdi>590 ₪</bdi></s><span>أو <bdi>$110</bdi> <s><bdi>$199</bdi></s></span></p>
+  <a class="btn" href="/jalsa/">احجز جلستك</a>
+  <p class="small">6 أسئلة قصيرة، وبعدها تفاصيل الدفع والموعد.</p>
+</section>
+</main>
+<script>
+(function(){
+  // فتح: الجمعة 1.1.2027 08:00، إغلاق: الأحد 3.1.2027 22:00 بتوقيت القدس
+  var open=Date.parse('2027-01-01T08:00:00+02:00'),close=Date.parse('2027-01-03T22:00:00+02:00'),now=Date.now();
+  var v=document.getElementById('v'),u=document.getElementById('until'),o=document.getElementById('offer'),l=document.querySelector('.lead');
+  function shut(t){v.pause();v.removeAttribute('src');v.hidden=true;o.hidden=true;l.hidden=true;u.textContent=t}
+  if(now<open)return shut('التسجيل يفتح يوم الجمعة 1.1 الساعة 08:00 بتوقيت القدس.');
+  if(now>=close)return shut('التسجيل مغلق. شكرا لاهتمامك باللقاء.');
+  v.src=v.dataset.src;
+  setTimeout(function(){o.hidden=true},close-now);
+})();
+</script>
+</body></html>
