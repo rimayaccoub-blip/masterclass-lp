@@ -84,11 +84,18 @@
     </form>
   </section>
 
+  <section id="closed" hidden style="text-align:center">
+    <h2>السعر الخاص انتهى</h2>
+    <p>بتقدر تحجز جلسة بالسعر العادي، <bdi>590 ₪</bdi>.</p>
+    <a class="btn" href="https://www.rimayaqub.com/focus/">تفاصيل الجلسة</a>
+  </section>
+
   <section class="done" id="done" aria-live="polite">
     <div class="tick">✓</div>
     <h2>وصلت إجاباتك</h2>
     <p>ضل خطوة وحدة: الدفع. بعده بنبعتلك رابط لاختيار الموعد.</p>
     <p class="price"><bdi>349 ₪</bdi> <s>بدل <bdi>590 ₪</bdi></s></p>
+    <p>السعر الخاص ساري لحد الاثنين <bdi>4.1</bdi> الساعة <bdi>20:00</bdi> بتوقيت القدس.</p>
     <div class="pay"><a class="btn" id="payIls" href="https://mrng.to/BTDUKquWxv">الدفع بالشيكل</a></div>
     <div id="usdBox"><p class="price" style="margin-top:22px!important"><bdi>$110</bdi> <s>بدل <bdi>$199</bdi></s></p>
     <div class="pay"><a class="btn alt" id="payUsd" href="#">الدفع بالدولار</a></div></div>
@@ -106,6 +113,17 @@ const CONFIG = {
   SOURCE: 'لقاء 30.12 · جلسة 349',
   SEND: true
 };
+
+// السعر الخاص بينتهي لحاله: الاثنين 4.1.2027 20:00 بتوقيت القدس
+const PRICE_END = Date.parse('2027-01-04T20:00:00+02:00');
+function closeIfOver(){
+  if (Date.now() < PRICE_END) return false;
+  document.getElementById('formView').style.display = 'none';
+  document.getElementById('done').style.display = 'none';
+  document.getElementById('closed').hidden = false;
+  return true;
+}
+closeIfOver(); setInterval(closeIfOver, 15000);
 
 const form = document.getElementById('fitForm');
 const val = n => (form.elements[n] && form.elements[n].value || '').trim();
@@ -157,6 +175,7 @@ form.addEventListener('input', e => { const q = e.target.closest('.q'); if (q) q
 
 form.addEventListener('submit', async e => {
   e.preventDefault();
+  if (closeIfOver()) return;
   const a = collect();
   if (!validate(a)) return;
   const btn = document.getElementById('sendBtn');
